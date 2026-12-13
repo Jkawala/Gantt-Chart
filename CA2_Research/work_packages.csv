@@ -1,0 +1,9 @@
+Work Package,Activity,Description,Deliverable,Start Week,Duration,Dependency
+WP1,Research Design,Finalise research questions and review plan,Research Protocol,1,1,None
+WP2,Literature Search,Search academic databases and identify sources,Initial Source Collection,1,2,WP1
+WP3,Screening,Screen and evaluate publications,Selected Literature Set,3,1,WP2
+WP4,Evidence Extraction,Extract and organise relevant evidence,Evidence Matrix,3,2,WP3
+WP5,Comparative Analysis,Conduct thematic and comparative analysis,Analysis Findings,5,2,WP4
+WP6,Evaluation Framework,Develop integrated evaluation framework,Proposed Framework,6,1,WP5
+WP7,Report Writing,Write and review research report,Completed Research Report,7,1,WP6
+WP8,Final Review,Proofreading and presentation preparation,Final Report and Presentation,8,1,WP7
